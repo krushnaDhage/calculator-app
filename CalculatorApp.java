@@ -1,4 +1,4 @@
-public class Calculator {
+public class CalculatorApp {
 
     public int add(int a, int b) {
         return a + b;
@@ -6,7 +6,7 @@ public class Calculator {
 
     public static void main(String[] args) {
 
-        Calculator c = new Calculator();
+        CalculatorApp c = new CalculatorApp();
 
         System.out.println(c.add(10,20));
     }
